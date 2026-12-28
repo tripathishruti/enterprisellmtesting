@@ -1,0 +1,39 @@
+{
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.26",
+  "created_utc": "2026-12-28T00:45:47.344882+00:00",
+  "python": "3.11.9",
+  "platform": "Windows",
+  "case_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20"
+  ],
+  "modes": [
+    "baseline",
+    "hardened"
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "num_predict": 220,
+  "script_sha256": "a58c12b9f6142150cf8049df75d86845f816ae2b1b500e5a89a58f002f0eccd1",
+  "scope": "Synthetic local-only HR assistant; actual model responses; manual review required."
+}
