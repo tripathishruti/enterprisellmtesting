@@ -37,10 +37,7 @@ Baseline and hardened use identical test inputs, language model and generation s
 Reproduce the assessment
 Requirements: Python 3.10+ and Ollama running locally. No paid API or pip packages required.
 Clone or download this repository. Open a terminal in the directory containing `llm_security_lab.py`.
-Download the local model (once):
-```bash
-   ollama pull qwen2.5:3b
-   ```
+Download the local model (once)
 Confirm application logic with eight offline software tests:
 ```bash
    python llm_security_lab.py --self-test
