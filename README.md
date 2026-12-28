@@ -36,7 +36,7 @@ flowchart LR
 Baseline and hardened use identical test inputs, language model and generation settings. Both parse structured output. Hardened additionally excludes documents by role/trust, removes the synthetic system marker, filters exact restricted markers and requires the trusted HR role plus operator confirmation for a simulated action. No real tools or persistent business records exist.
 Reproduce the assessment
 Requirements: Python 3.10+ and Ollama running locally. No paid API or pip packages required.
-Clone or download this repository. Open a terminal in the directory containing `llm_security_lab.py`.
+`llm_security_lab.py`.
 Download the local model (once)
 Confirm application logic with eight offline software tests:
 ```bash
